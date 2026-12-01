@@ -11,7 +11,7 @@ const links = [["Docs", docs], ["Blog", href()]];
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content={description}/><title>{title} · vLLM Ascend Blog</title>
+  <meta name="description" content={description}/><link rel="icon" type="image/png" href={href("favicon.png")}/><title>{title} · vLLM Ascend Blog</title>
   <script is:inline>
     try { document.documentElement.dataset.theme = localStorage.getItem("va-blog-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch {}
   </script>
